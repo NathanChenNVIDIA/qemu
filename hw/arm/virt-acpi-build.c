@@ -802,7 +802,7 @@ static void acpi_dsdt_add_pci(Aml *scope, const MemMapEntry *memmap,
         }
     }
 
-    if (vms->highmem_cxl) {
+    if (vms->highmem_cxl_mmio) {
         cfg.cxl_mmio.base = memmap[VIRT_HIGH_CXL_MMIO].base;
         cfg.cxl_mmio.size = memmap[VIRT_HIGH_CXL_MMIO].size;
     }
